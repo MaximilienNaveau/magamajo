@@ -35,3 +35,22 @@ trampoline:
     - "v3.0.0"
     - "v3.1.0"
     - "v3.1.2"
+
+bougette:
+  git: https://github.com/MaximilienNaveau/bougette
+  name: "Bougette"
+  description: |
+    Bougette gère vos budgets, seul ou à plusieurs : le vôtre, celui du foyer, d'une colocation ou d'un appartement en location. Vos données restent sur vos appareils.
+
+    • Le prévu (postes mensuels, trimestriels, annuels…) et le réel (opérations), comparés mois par mois, avec des couleurs en cas de dépassement
+    • Cagnottes, soldes mensuels et cumulés, bilan de l'année par catégorie
+    • Budgets partagés : versements, avances et équilibrages entre membres, visibles dans le budget de chacun
+    • Synchronisation chiffrée entre vos appareils sur le réseau local, ou par votre propre serveur ; liaison par QR code
+    • Export CSV et JSON, corbeille, notifications internes
+    • Sans compte, sans publicité, sans pistage ; logiciel libre (MIT ou Apache-2.0)
+
+    Bougette manages your budgets, alone or shared: your own, a household's, a flatshare's or a rented flat's. Plan versus actual month by month, pots, yearly totals by category, shared budgets with contributions and settlements between members, encrypted sync between your devices on the local network or through your own server. No account, no ads, no tracking. Free software (MIT or Apache-2.0). In French and English.
+
+  # As described on https://f-droid.org/en/docs/Build_Metadata_Reference/#Categories
+  categories:
+    - Money
