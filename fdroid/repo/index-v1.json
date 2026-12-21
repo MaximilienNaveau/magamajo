@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797869233000,
+    "timestamp": 1797872926000,
     "version": 20002,
     "name": "Magamajo F-Droid Repo Demo",
     "icon": "rob_transparent.png",
@@ -12,6 +12,27 @@
     "uninstall": []
   },
   "apps": [
+    {
+      "authorName": "MaximilienNaveau",
+      "categories": [
+        "Money"
+      ],
+      "suggestedVersionName": "0.1.0",
+      "suggestedVersionCode": "1",
+      "description": "Bougette g\u00e8re vos budgets, seul ou \u00e0 plusieurs : le v\u00f4tre, celui du foyer, d'une colocation ou d'un appartement en location. Vos donn\u00e9es restent sur vos appareils.\n\n\u2022 Le pr\u00e9vu (postes mensuels, trimestriels, annuels\u2026) et le r\u00e9el (op\u00e9rations), compar\u00e9s mois par mois, avec des couleurs en cas de d\u00e9passement\n\u2022 Cagnottes, soldes mensuels et cumul\u00e9s, bilan de l'ann\u00e9e par cat\u00e9gorie\n\u2022 Budgets partag\u00e9s : versements, avances et \u00e9quilibrages entre membres, visibles dans le budget de chacun\n\u2022 Synchronisation chiffr\u00e9e entre vos appareils sur le r\u00e9seau local, ou par votre propre serveur ; liaison par QR code\n\u2022 Export CSV et JSON, corbeille, notifications internes\n\u2022 Sans compte, sans publicit\u00e9, sans pistage ; logiciel libre (MIT ou Apache-2.0)\n\nBougette manages your budgets, alone or shared: your own, a household's, a flatshare's or a rented flat's. Plan versus actual month by month, pots, yearly totals by category, shared budgets with contributions and settlements between members, encrypted sync between your devices on the local network or through your own server. No account, no ads, no tracking. Free software (MIT or Apache-2.0). In French and English.\n",
+      "license": "Apache-2.0",
+      "name": "Bougette",
+      "sourceCode": "https://github.com/MaximilienNaveau/bougette",
+      "summary": "Budget app for famililies and friends",
+      "added": 1797872907000,
+      "packageName": "com.magamajo.bougette",
+      "lastUpdated": 1797872907000,
+      "localized": {
+        "en-US": {
+          "whatsNew": "## What's Changed\n* Bump actions/checkout from 6 to 7 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/1\n* Bump nixpkgs from `d4f25a3` to `0490633` by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/4\n* Bump uuid from 1.29.2 to 1.29.3 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/3\n* Bump iroh from 1.4.1 to 1.5.0 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/5\n* Bump sha2 from 0.11.1 to 0.11.2 by "
+        }
+      }
+    },
     {
       "authorName": "MaximilienNaveau",
       "categories": [
@@ -50,6 +71,62 @@
     }
   ],
   "packages": {
+    "com.magamajo.bougette": [
+      {
+        "added": 1797872907000,
+        "apkName": "bougette_v0.1.0.apk",
+        "features": [
+          "android.hardware.camera.any"
+        ],
+        "hash": "3e36cca0263acc7e9a6809f3ffddd251246022132506e3a441b053a7b07f641e",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "com.magamajo.bougette",
+        "sig": "4d84e611d6da5e895b5de35695d90bd3",
+        "signer": "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402",
+        "size": 35670769,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "com.magamajo.bougette.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ]
+        ],
+        "versionCode": 1,
+        "versionName": "0.1.0"
+      }
+    ],
     "com.magamajo.trampoline": [
       {
         "added": 1794589951000,

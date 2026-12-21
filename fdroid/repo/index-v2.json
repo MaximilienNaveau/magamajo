@@ -14,11 +14,16 @@
       }
     },
     "address": "https://raw.githubusercontent.com/MaximilienNaveau/magamajo/main/fdroid/repo",
-    "timestamp": 1797869233000,
+    "timestamp": 1797872926000,
     "categories": {
       "Games": {
         "name": {
           "en-US": "Games"
+        }
+      },
+      "Money": {
+        "name": {
+          "en-US": "Money"
         }
       },
       "Writing": {
@@ -29,6 +34,86 @@
     }
   },
   "packages": {
+    "com.magamajo.bougette": {
+      "metadata": {
+        "added": 1797872907000,
+        "categories": [
+          "Money"
+        ],
+        "lastUpdated": 1797872907000,
+        "license": "Apache-2.0",
+        "sourceCode": "https://github.com/MaximilienNaveau/bougette",
+        "authorName": "MaximilienNaveau",
+        "name": {
+          "en-US": "Bougette"
+        },
+        "summary": {
+          "en-US": "Budget app for famililies and friends"
+        },
+        "description": {
+          "en-US": "Bougette gère vos budgets, seul ou à plusieurs : le vôtre, celui du foyer, d'une colocation ou d'un appartement en location. Vos données restent sur vos appareils.\n\n• Le prévu (postes mensuels, trimestriels, annuels…) et le réel (opérations), comparés mois par mois, avec des couleurs en cas de dépassement\n• Cagnottes, soldes mensuels et cumulés, bilan de l'année par catégorie\n• Budgets partagés : versements, avances et équilibrages entre membres, visibles dans le budget de chacun\n• Synchronisation chiffrée entre vos appareils sur le réseau local, ou par votre propre serveur ; liaison par QR code\n• Export CSV et JSON, corbeille, notifications internes\n• Sans compte, sans publicité, sans pistage ; logiciel libre (MIT ou Apache-2.0)\n\nBougette manages your budgets, alone or shared: your own, a household's, a flatshare's or a rented flat's. Plan versus actual month by month, pots, yearly totals by category, shared budgets with contributions and settlements between members, encrypted sync between your devices on the local network or through your own server. No account, no ads, no tracking. Free software (MIT or Apache-2.0). In French and English.\n"
+        },
+        "preferredSigner": "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
+      },
+      "versions": {
+        "3e36cca0263acc7e9a6809f3ffddd251246022132506e3a441b053a7b07f641e": {
+          "added": 1797872907000,
+          "file": {
+            "name": "/bougette_v0.1.0.apk",
+            "sha256": "3e36cca0263acc7e9a6809f3ffddd251246022132506e3a441b053a7b07f641e",
+            "size": 35670769
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 1,
+            "features": [
+              {
+                "name": "android.hardware.camera.any"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "com.magamajo.bougette.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              }
+            ]
+          }
+        }
+      }
+    },
     "com.magamajo.trampoline": {
       "metadata": {
         "added": 1748932437000,
