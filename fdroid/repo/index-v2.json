@@ -14,7 +14,7 @@
       }
     },
     "address": "https://raw.githubusercontent.com/MaximilienNaveau/magamajo/main/fdroid/repo",
-    "timestamp": 1797872926000,
+    "timestamp": 1797873681000,
     "categories": {
       "Games": {
         "name": {
@@ -52,6 +52,13 @@
         },
         "description": {
           "en-US": "Bougette gère vos budgets, seul ou à plusieurs : le vôtre, celui du foyer, d'une colocation ou d'un appartement en location. Vos données restent sur vos appareils.\n\n• Le prévu (postes mensuels, trimestriels, annuels…) et le réel (opérations), comparés mois par mois, avec des couleurs en cas de dépassement\n• Cagnottes, soldes mensuels et cumulés, bilan de l'année par catégorie\n• Budgets partagés : versements, avances et équilibrages entre membres, visibles dans le budget de chacun\n• Synchronisation chiffrée entre vos appareils sur le réseau local, ou par votre propre serveur ; liaison par QR code\n• Export CSV et JSON, corbeille, notifications internes\n• Sans compte, sans publicité, sans pistage ; logiciel libre (MIT ou Apache-2.0)\n\nBougette manages your budgets, alone or shared: your own, a household's, a flatshare's or a rented flat's. Plan versus actual month by month, pots, yearly totals by category, shared budgets with contributions and settlements between members, encrypted sync between your devices on the local network or through your own server. No account, no ads, no tracking. Free software (MIT or Apache-2.0). In French and English.\n"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.magamajo.bougette/en-US/icon_I-WRbQs081iG4g30B-yeuqNlmgZFceYEv3S0Z7QhjRQ=.png",
+            "sha256": "23e5916d0b34f35886e20df407ec9ebaa3659a064571e604bf74b467b4218d14",
+            "size": 27201
+          }
         },
         "preferredSigner": "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
       },

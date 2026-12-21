@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797872926000,
+    "timestamp": 1797873681000,
     "version": 20002,
     "name": "Magamajo F-Droid Repo Demo",
     "icon": "rob_transparent.png",
@@ -29,6 +29,7 @@
       "lastUpdated": 1797872907000,
       "localized": {
         "en-US": {
+          "icon": "icon_I-WRbQs081iG4g30B-yeuqNlmgZFceYEv3S0Z7QhjRQ=.png",
           "whatsNew": "## What's Changed\n* Bump actions/checkout from 6 to 7 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/1\n* Bump nixpkgs from `d4f25a3` to `0490633` by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/4\n* Bump uuid from 1.29.2 to 1.29.3 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/3\n* Bump iroh from 1.4.1 to 1.5.0 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/5\n* Bump sha2 from 0.11.1 to 0.11.2 by "
         }
       }
