@@ -1,6 +1,3 @@
-Categories:
-- Games
-- Writing
 CurrentVersion: 4.1.1
 CurrentVersionCode: 4001001
 Description: |
@@ -17,10 +14,13 @@ Description: |
   • Logiciel libre (GPL-3.0)
 
   Trampoline is a French word game designed by Michel Cheenne and made by Maximilien Naveau: build 13 nine-letter words on a grid, with tiles whose two faces (yellow and green) carry different letters. Solo or 2-4 players on one device, free play and 10 crosswords, animated rules, no ads, no tracking. The game is in French.
+Categories:
+- Games
+- Writing
 SourceCode: https://github.com/MaximilienNaveau/trampoline
-Name: Trampoline
-IssueTracker: ''
 AuthorName: MaximilienNaveau
 WebSite: ''
-License: GPL-3.0
 Summary: 'Jeu de lettres : faites rebondir les mots ! Seul ou jusqu''à 4 joueurs'
+Name: Trampoline
+License: GPL-3.0
+IssueTracker: ''

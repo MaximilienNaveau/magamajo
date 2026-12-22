@@ -1,15 +1,10 @@
-## What's Changed
-* Bump actions/checkout from 6 to 7 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/1
-* Bump nixpkgs from `d4f25a3` to `0490633` by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/4
-* Bump uuid from 1.29.2 to 1.29.3 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/3
-* Bump iroh from 1.4.1 to 1.5.0 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/5
-* Bump sha2 from 0.11.1 to 0.11.2 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/7
-* Bump sha2 from 0.11.2 to 0.11.3 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/11
-* Bump getrandom from 0.4.3 to 0.4.4 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/15
-* Bump rusqlite from 0.43.0 to 0.44.0 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/17
-* Bump iroh from 1.5.0 to 1.7.0 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/18
+Première version de Bougette, pour Android (ARM 64 bits) et Linux.
 
-## New Contributors
-* @dependabot[bot] made their first contribution in https://github.com/MaximilienNaveau/bougette/pull/1
+- Budgets personnels et partagés : le prévu (postes) et le réel (opérations), comparés mois par mois
+- Cagnottes, soldes mensuels et cumulés, bilan de l'année par catégorie
+- Versements, avances et équilibrages entre membres, visibles dans le budget de chacun
+- Synchronisation chiffrée entre vos appareils sur le réseau local, ou par votre propre serveur ; liaison par QR code
+- Export CSV et JSON, corbeille, notifications
+- Sans compte, sans publicité, sans pistage
 
-**Full Changelog**: https://github.com/MaximilienNaveau/bougette/commits/v0.1.0
+First release of Bougette, for Android (64-bit ARM) and Linux: personal and shared budgets, plan versus actual month by month, pots, yearly totals by category, settlements between members, encrypted sync between your devices (local network or your own server), QR code linking, CSV/JSON export. No account, no ads, no tracking.

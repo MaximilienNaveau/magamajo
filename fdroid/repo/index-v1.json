@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797873681000,
+    "timestamp": 1797931337000,
     "version": 20002,
     "name": "Magamajo F-Droid Repo Demo",
     "icon": "rob_transparent.png",
@@ -30,7 +30,7 @@
       "localized": {
         "en-US": {
           "icon": "icon_I-WRbQs081iG4g30B-yeuqNlmgZFceYEv3S0Z7QhjRQ=.png",
-          "whatsNew": "## What's Changed\n* Bump actions/checkout from 6 to 7 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/1\n* Bump nixpkgs from `d4f25a3` to `0490633` by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/4\n* Bump uuid from 1.29.2 to 1.29.3 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/3\n* Bump iroh from 1.4.1 to 1.5.0 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/5\n* Bump sha2 from 0.11.1 to 0.11.2 by "
+          "whatsNew": "Premi\u00e8re version de Bougette, pour Android (ARM 64 bits) et Linux.\n\n- Budgets personnels et partag\u00e9s : le pr\u00e9vu (postes) et le r\u00e9el (op\u00e9rations), compar\u00e9s mois par mois\n- Cagnottes, soldes mensuels et cumul\u00e9s, bilan de l'ann\u00e9e par cat\u00e9gorie\n- Versements, avances et \u00e9quilibrages entre membres, visibles dans le budget de chacun\n- Synchronisation chiffr\u00e9e entre vos appareils sur le r\u00e9seau local, ou par votre propre serveur ; liaison par QR code\n- Export CSV et JSON, corbeille, notifications\n- Sans "
         }
       }
     },
