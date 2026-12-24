@@ -1,0 +1,1 @@
+Sur l'écran d'accueil, « Jouer en ligne » devient orange et indique combien de parties en ligne t'attendent : c'est à toi de jouer, ou une invitation à répondre.
