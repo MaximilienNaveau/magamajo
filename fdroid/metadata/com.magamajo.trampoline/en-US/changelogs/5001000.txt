@@ -1,0 +1,2 @@
+Le bouton retour d'Android revient un écran en arrière au lieu de quitter le jeu.
+En ligne : un tour envoyé deux fois n'est plus compté deux fois, la partie se remet à jour après une coupure pendant l'envoi d'un tour, et « Jouer en ligne » se reconnecte tout seul quand on revient dans l'application.

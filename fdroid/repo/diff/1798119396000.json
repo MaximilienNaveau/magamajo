@@ -1,0 +1,14 @@
+{
+  "repo": {
+    "timestamp": 1798119405000
+  },
+  "packages": {
+    "com.magamajo.trampoline": {
+      "versions": {
+        "c822ad785fdecd9939d350b8cf3ba0097bdcf2b594a21c82b15934c187872513": {
+          "releaseChannels": null
+        }
+      }
+    }
+  }
+}

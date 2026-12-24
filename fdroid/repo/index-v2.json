@@ -14,7 +14,7 @@
       }
     },
     "address": "https://raw.githubusercontent.com/MaximilienNaveau/magamajo/main/fdroid/repo",
-    "timestamp": 1798111301000,
+    "timestamp": 1798119405000,
     "categories": {
       "Games": {
         "name": {
@@ -128,7 +128,7 @@
           "Games",
           "Writing"
         ],
-        "lastUpdated": 1798110348000,
+        "lastUpdated": 1798119396000,
         "license": "GPL-3.0",
         "sourceCode": "https://github.com/MaximilienNaveau/trampoline",
         "screenshots": {
@@ -212,6 +212,36 @@
         "preferredSigner": "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
       },
       "versions": {
+        "c822ad785fdecd9939d350b8cf3ba0097bdcf2b594a21c82b15934c187872513": {
+          "added": 1798119396000,
+          "file": {
+            "name": "/trampoline_v5.1.0.apk",
+            "sha256": "c822ad785fdecd9939d350b8cf3ba0097bdcf2b594a21c82b15934c187872513",
+            "size": 80094374
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "5.1.0",
+            "versionCode": 5001000,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              }
+            ]
+          }
+        },
         "da8e76b00c88697b36193896e094e1977233cb9472c838f7e90edb0f9613ac3f": {
           "added": 1798110348000,
           "file": {
