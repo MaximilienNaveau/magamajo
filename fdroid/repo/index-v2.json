@@ -14,7 +14,7 @@
       }
     },
     "address": "https://raw.githubusercontent.com/MaximilienNaveau/magamajo/main/fdroid/repo",
-    "timestamp": 1798123448000,
+    "timestamp": 1798125906000,
     "categories": {
       "Games": {
         "name": {
@@ -40,7 +40,7 @@
         "categories": [
           "Money"
         ],
-        "lastUpdated": 1797872907000,
+        "lastUpdated": 1798125888000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/MaximilienNaveau/bougette",
         "authorName": "MaximilienNaveau",
@@ -63,6 +63,62 @@
         "preferredSigner": "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
       },
       "versions": {
+        "8363d672f4f0913d06de77285f934f88c8b4bdb20afeab3ec3e0bf77fc659712": {
+          "added": 1798125888000,
+          "file": {
+            "name": "/bougette_v0.2.0.apk",
+            "sha256": "8363d672f4f0913d06de77285f934f88c8b4bdb20afeab3ec3e0bf77fc659712",
+            "size": 31197937
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.2.0",
+            "versionCode": 2,
+            "features": [
+              {
+                "name": "android.hardware.camera.any"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "com.magamajo.bougette.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              }
+            ]
+          }
+        },
         "3e36cca0263acc7e9a6809f3ffddd251246022132506e3a441b053a7b07f641e": {
           "added": 1797872907000,
           "file": {

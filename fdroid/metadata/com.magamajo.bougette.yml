@@ -1,8 +1,8 @@
-Summary: Budget app for famililies and friends
-Categories:
-- Money
-License: Apache-2.0
 Name: Bougette
+CurrentVersionCode: 2
+SourceCode: https://github.com/MaximilienNaveau/bougette
+License: Apache-2.0
+WebSite: ''
 Description: |
   Bougette gère vos budgets, seul ou à plusieurs : le vôtre, celui du foyer, d'une colocation ou d'un appartement en location. Vos données restent sur vos appareils.
 
@@ -14,9 +14,9 @@ Description: |
   • Sans compte, sans publicité, sans pistage ; logiciel libre (MIT ou Apache-2.0)
 
   Bougette manages your budgets, alone or shared: your own, a household's, a flatshare's or a rented flat's. Plan versus actual month by month, pots, yearly totals by category, shared budgets with contributions and settlements between members, encrypted sync between your devices on the local network or through your own server. No account, no ads, no tracking. Free software (MIT or Apache-2.0). In French and English.
+Categories:
+- Money
 IssueTracker: ''
+Summary: Budget app for famililies and friends
+CurrentVersion: 0.2.0
 AuthorName: MaximilienNaveau
-SourceCode: https://github.com/MaximilienNaveau/bougette
-CurrentVersion: 0.1.0
-WebSite: ''
-CurrentVersionCode: 1

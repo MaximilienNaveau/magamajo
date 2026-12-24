@@ -1,0 +1,8 @@
+## What's Changed
+* Bump cachix/cachix-action from 17 to 18 by @dependabot[bot] in https://github.com/MaximilienNaveau/bougette/pull/13
+* Auto-merge Dependabot's major updates too by @MaximilienNaveau in https://github.com/MaximilienNaveau/bougette/pull/20
+
+## New Contributors
+* @MaximilienNaveau made their first contribution in https://github.com/MaximilienNaveau/bougette/pull/20
+
+**Full Changelog**: https://github.com/MaximilienNaveau/bougette/compare/v0.1.0...v0.2.0
