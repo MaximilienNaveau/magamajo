@@ -1,0 +1,26 @@
+name: Dependabot auto-merge
+
+# Merges Dependabot's PRs (GitHub Actions updates, majors included) as
+# soon as they are opened. Nothing can test them first: fdroid.yml needs
+# the repo's signing secrets, which Dependabot's PRs don't get. A broken
+# update only makes the next fdroid.yml run fail before it pushes, so the
+# published repo stays as it was until the update is fixed.
+#
+# A merge made with GITHUB_TOKEN starts no workflow: the update is used
+# from fdroid.yml's next run (the nightly one at the latest).
+on: pull_request
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge:
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge the PR
+        run: gh pr merge --merge --delete-branch "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
