@@ -1,11 +1,11 @@
 {
   "repo": {
-    "timestamp": 1798110361000,
+    "timestamp": 1798111301000,
     "version": 20002,
-    "name": "Magamajo F-Droid Repo Demo",
+    "name": "Magamajo",
     "icon": "rob_transparent.png",
     "address": "https://raw.githubusercontent.com/MaximilienNaveau/magamajo/main/fdroid/repo",
-    "description": "This is a repository of apps to be used with F-Droid. Applications in this repository are either official binaries built by the original application developers, or are binaries built from source by the admin of Magamajo using the tools on https://gitlab.com/fdroid."
+    "description": "Les applications de Magamajo, dont le jeu Trampoline et Bougette pour le budget, publi\u00e9es par leur d\u00e9veloppeur."
   },
   "requests": {
     "install": [],
