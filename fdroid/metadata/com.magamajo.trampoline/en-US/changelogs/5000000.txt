@@ -1,0 +1,3 @@
+Nouveau : « Jouer en ligne ». Choisissez un nom, ajoutez vos amis et jouez jusqu'à 4, chacun son tour quand il veut : le serveur garde la partie entre les tours. Pour cela, Android demande maintenant l'accès à Internet, qui ne sert qu'au jeu en ligne ; le serveur ne garde que votre nom, vos amis et vos parties.
+« Reprendre une partie » liste toutes vos parties en cours.
+Une sélection de lettres glissée vers la main y retourne.

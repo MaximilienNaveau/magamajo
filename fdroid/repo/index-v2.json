@@ -14,7 +14,7 @@
       }
     },
     "address": "https://raw.githubusercontent.com/MaximilienNaveau/magamajo/main/fdroid/repo",
-    "timestamp": 1798104678000,
+    "timestamp": 1798110361000,
     "categories": {
       "Games": {
         "name": {
@@ -128,7 +128,7 @@
           "Games",
           "Writing"
         ],
-        "lastUpdated": 1794589951000,
+        "lastUpdated": 1798110348000,
         "license": "GPL-3.0",
         "sourceCode": "https://github.com/MaximilienNaveau/trampoline",
         "screenshots": {
@@ -200,7 +200,7 @@
           "en-US": "Jeu de lettres : faites rebondir les mots ! Seul ou jusqu'à 4 joueurs"
         },
         "description": {
-          "en-US": "Trampoline est un jeu de lettres imaginé par Michel Cheenne et réalisé par Maximilien Naveau : 13 mots de 9 lettres à construire sur une grille, avec des lettres qui « rebondissent ».\n\nChaque tuile a deux faces, une jaune et une verte, avec une lettre différente de chaque côté. Posez un mot sur une ligne, touchez une lettre pour la retourner, allongez les mots déjà posés, échangez une lettre avec celles de votre main, déplacez un bloc de lettres… Le jaune rapporte, le vert coûte, et les dernières lettres d'un mot rapportent le plus.\n\n• Seul ou de 2 à 4 joueurs sur le même appareil\n• Jeu libre et 10 grilles de mots croisés\n• « Comment jouer » : les règles en petites animations\n• Dictionnaire français complet, sans connexion\n• Musique et bruitages originaux\n• Sans publicité, sans pistage, aucune donnée collectée\n• Logiciel libre (GPL-3.0)\n\nTrampoline is a French word game designed by Michel Cheenne and made by Maximilien Naveau: build 13 nine-letter words on a grid, with tiles whose two faces (yellow and green) carry different letters. Solo or 2-4 players on one device, free play and 10 crosswords, animated rules, no ads, no tracking. The game is in French.\n"
+          "en-US": "Trampoline est un jeu de lettres imaginé par Michel Cheenne et réalisé par Maximilien Naveau : 13 mots de 9 lettres à construire sur une grille, avec des lettres qui « rebondissent ».\n\nChaque tuile a deux faces, une jaune et une verte, avec une lettre différente de chaque côté. Posez un mot sur une ligne, touchez une lettre pour la retourner, allongez les mots déjà posés, échangez une lettre avec celles de votre main, déplacez un bloc de lettres… Le jaune rapporte, le vert coûte, et les dernières lettres d'un mot rapportent le plus.\n\n• Seul ou de 2 à 4 joueurs sur le même appareil\n• En ligne avec vos amis, jusqu'à 4 : chacun joue son tour quand il veut\n• Jeu libre et 10 grilles de mots croisés\n• « Comment jouer » : les règles en petites animations\n• Dictionnaire français complet, sans connexion\n• Musique et bruitages originaux\n• Sans publicité, sans pistage ; en ligne, le serveur ne garde que votre nom, vos amis et vos parties\n• Logiciel libre (GPL-3.0)\n\nTrampoline is a French word game designed by Michel Cheenne and made by Maximilien Naveau: build 13 nine-letter words on a grid, with tiles whose two faces (yellow and green) carry different letters. Solo or 2-4 players on one device, or online with up to 3 friends, free play and 10 crosswords, animated rules, no ads, no tracking (online, the server keeps only your name, friends and games). The game is in French.\n"
         },
         "icon": {
           "en-US": {
@@ -212,6 +212,36 @@
         "preferredSigner": "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
       },
       "versions": {
+        "da8e76b00c88697b36193896e094e1977233cb9472c838f7e90edb0f9613ac3f": {
+          "added": 1798110348000,
+          "file": {
+            "name": "/trampoline_v5.0.0.apk",
+            "sha256": "da8e76b00c88697b36193896e094e1977233cb9472c838f7e90edb0f9613ac3f",
+            "size": 80094384
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "5.0.0",
+            "versionCode": 5000000,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              }
+            ]
+          }
+        },
         "47b29f4e190ab99deeb3d427cc2d605534d61592d809188466047cbe863303fb": {
           "added": 1794589951000,
           "file": {

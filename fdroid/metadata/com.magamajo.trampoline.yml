@@ -1,26 +1,27 @@
+AuthorName: MaximilienNaveau
 Categories:
 - Games
 - Writing
+SourceCode: https://github.com/MaximilienNaveau/trampoline
+IssueTracker: ''
+Summary: 'Jeu de lettres : faites rebondir les mots ! Seul ou jusqu''à 4 joueurs'
+WebSite: ''
 Name: Trampoline
-CurrentVersionCode: 4001001
+License: GPL-3.0
+CurrentVersionCode: 5000000
+CurrentVersion: 5.0.0
 Description: |
   Trampoline est un jeu de lettres imaginé par Michel Cheenne et réalisé par Maximilien Naveau : 13 mots de 9 lettres à construire sur une grille, avec des lettres qui « rebondissent ».
 
   Chaque tuile a deux faces, une jaune et une verte, avec une lettre différente de chaque côté. Posez un mot sur une ligne, touchez une lettre pour la retourner, allongez les mots déjà posés, échangez une lettre avec celles de votre main, déplacez un bloc de lettres… Le jaune rapporte, le vert coûte, et les dernières lettres d'un mot rapportent le plus.
 
   • Seul ou de 2 à 4 joueurs sur le même appareil
+  • En ligne avec vos amis, jusqu'à 4 : chacun joue son tour quand il veut
   • Jeu libre et 10 grilles de mots croisés
   • « Comment jouer » : les règles en petites animations
   • Dictionnaire français complet, sans connexion
   • Musique et bruitages originaux
-  • Sans publicité, sans pistage, aucune donnée collectée
+  • Sans publicité, sans pistage ; en ligne, le serveur ne garde que votre nom, vos amis et vos parties
   • Logiciel libre (GPL-3.0)
 
-  Trampoline is a French word game designed by Michel Cheenne and made by Maximilien Naveau: build 13 nine-letter words on a grid, with tiles whose two faces (yellow and green) carry different letters. Solo or 2-4 players on one device, free play and 10 crosswords, animated rules, no ads, no tracking. The game is in French.
-Summary: 'Jeu de lettres : faites rebondir les mots ! Seul ou jusqu''à 4 joueurs'
-License: GPL-3.0
-AuthorName: MaximilienNaveau
-SourceCode: https://github.com/MaximilienNaveau/trampoline
-IssueTracker: ''
-WebSite: ''
-CurrentVersion: 4.1.1
+  Trampoline is a French word game designed by Michel Cheenne and made by Maximilien Naveau: build 13 nine-letter words on a grid, with tiles whose two faces (yellow and green) carry different letters. Solo or 2-4 players on one device, or online with up to 3 friends, free play and 10 crosswords, animated rules, no ads, no tracking (online, the server keeps only your name, friends and games). The game is in French.
