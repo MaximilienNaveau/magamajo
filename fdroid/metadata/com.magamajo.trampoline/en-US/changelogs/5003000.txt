@@ -1,0 +1,6 @@
+- Les lettres se piochent à la fin du tour : prépare ton prochain coup pendant que les autres jouent.
+- Échanges possibles sur plusieurs mots dans le même tour.
+- Un doigt sélectionne les lettres, deux doigts font défiler la page.
+- Ton compte en ligne sur plusieurs appareils, grâce à un code.
+- Avec un compte, tes parties sont sauvegardées en ligne et te suivent d'un appareil à l'autre.
+- « Comment jouer » est à jour.

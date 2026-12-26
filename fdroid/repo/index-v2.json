@@ -14,7 +14,7 @@
       }
     },
     "address": "https://raw.githubusercontent.com/MaximilienNaveau/magamajo/main/fdroid/repo",
-    "timestamp": 1798276313000,
+    "timestamp": 1798297863000,
     "categories": {
       "Games": {
         "name": {
@@ -184,7 +184,7 @@
           "Games",
           "Writing"
         ],
-        "lastUpdated": 1798123435000,
+        "lastUpdated": 1798297846000,
         "license": "GPL-3.0",
         "sourceCode": "https://github.com/MaximilienNaveau/trampoline",
         "screenshots": {
@@ -192,58 +192,98 @@
             "en-US": [
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/1.jpg",
-                "sha256": "95a60540c9cf7b48be261be164150d069f7642233430193d892341d66deccaa0",
-                "size": 144520
+                "sha256": "30e69e0bfe4ba55319a5b094ab377ccfa0d3ca2d273f86d1d7ec1d5f59667e3d",
+                "size": 145898
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/10.jpg",
-                "sha256": "afa88af727c5b72cf34f072ddca313e533bce9f3af7ce4de7e2dfa87a3ef247e",
-                "size": 145701
+                "sha256": "fa4c465644271b5195c7796a97b871871ad40f88962691fd52cdc25109df9f3a",
+                "size": 157294
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/11.jpg",
-                "sha256": "bd72f2d6fd2a8c021d866c565f59e093eb116544101d997587d76d504dc858fd",
-                "size": 140701
+                "sha256": "5c62120e11e84c16f9e0e556c8f186436fb5a2aad25ffe91d93133f09a0405ff",
+                "size": 151438
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/12.jpg",
+                "sha256": "ee401474222b36e9ba2cb638a627118583e92a906bf788881552ec095f0b78c5",
+                "size": 178941
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/13.jpg",
+                "sha256": "05be40b6a843b442389d6758d428dc9d5236182ee1918e46828fa2c613259ae5",
+                "size": 147330
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/14.jpg",
+                "sha256": "e77f454be72d1f0bf5670a0133cf0881f9ddc594708601084914f2376e86c8c0",
+                "size": 149554
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/15.jpg",
+                "sha256": "5f63e561b7d31865138f90f21315f819c68bb830df89833e1f7929b17370cd38",
+                "size": 150882
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/16.jpg",
+                "sha256": "91b87d6dc02a2eaec2a5e467130251a90eb163e9336c15e3beecbcdd2e37625f",
+                "size": 134282
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/17.jpg",
+                "sha256": "65bb88d085504f19b591b6e09e00c51590491dedc5383c6a29997f2c2b9378f6",
+                "size": 126630
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/18.jpg",
+                "sha256": "667df6e5b36582106086959756aaacc8bd404415d1d902ec347af60f3e1f1e69",
+                "size": 166277
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/19.jpg",
+                "sha256": "b66ee99711d4436e5487fc06828042bf1656080e94822cf241218ed25cb187e1",
+                "size": 134412
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/2.jpg",
-                "sha256": "69463dbd825414e8c9652b0238e4535c5eb8df054d03df6149e883396ddd4ec7",
-                "size": 232196
+                "sha256": "7f75b84231f74773f0f8def8692ed57940a1bdf77253abcd3e6c6d0cab71debd",
+                "size": 233623
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/3.jpg",
-                "sha256": "46d0510f2d1fc1bb4eac56069e94ee58e7d105fa632d7b82edf87945b4eae27e",
-                "size": 146258
+                "sha256": "4a165b02f5ffc774330d8d1508913f1f9fb3a0863153781db5a14a7bde86add3",
+                "size": 147981
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/4.jpg",
-                "sha256": "e43d58ae7095a835ecfeffa20a2b22343cf8e48350597a65b42a039c63071bea",
-                "size": 134001
+                "sha256": "8c3bbf513688d9d16155cafb2f68f325e98432bb2d4b9f661a7dcbc46c27d197",
+                "size": 135557
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/5.jpg",
-                "sha256": "aa1237047c438bb07d248f7d3f026d3d0d39218b3de9d5021aca545807fb4d42",
-                "size": 147858
+                "sha256": "7a88410fdefc44c0124f388c925121ce82bf9229f067883e622ffb4383dc7793",
+                "size": 149334
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/6.jpg",
-                "sha256": "6e0ddb01a6da719103bf066af9dec4dcd9da34701286b6416adac32bddc456e2",
-                "size": 142866
+                "sha256": "74f8ce80b099d31a16ac8165bdfe9273017001efdbdea35a92f21b697206fa6b",
+                "size": 139547
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/7.jpg",
-                "sha256": "feae2c5d19a74b83428d98560bc8daf531fe3ef36bd2a3da7aea4b53d67811e2",
-                "size": 146750
+                "sha256": "56cef8aa06496374e8a9de25fcd671a3e614d090788a22b5570dca36b512e40b",
+                "size": 137382
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/8.jpg",
-                "sha256": "e900552fe13d73626b41f6c479cce48a36ef733b784e6bdf1a4621fff2c95a71",
-                "size": 148166
+                "sha256": "c20137ea9e10f9d30ab71806ab1e57791b8921f9f44b7a8f07dc6f3aae837a01",
+                "size": 144481
               },
               {
                 "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/9.jpg",
-                "sha256": "94a7a498fe2e8db449abf47c2c358be822eec20fb9cc7befa55bb1b31441273c",
-                "size": 145775
+                "sha256": "c55911d401b885d0e112eddbc5c1daab40db8f2e7113a55f71acc4b6e04e9fda",
+                "size": 148251
               }
             ]
           }
@@ -268,6 +308,36 @@
         "preferredSigner": "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
       },
       "versions": {
+        "d01eb106de474a958139de9818f67c6f645b8930c7dccdcdb7cf9cc41f06846a": {
+          "added": 1798297846000,
+          "file": {
+            "name": "/trampoline_v5.3.0.apk",
+            "sha256": "d01eb106de474a958139de9818f67c6f645b8930c7dccdcdb7cf9cc41f06846a",
+            "size": 80115333
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "5.3.0",
+            "versionCode": 5003000,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "89ce10f08ba6e5a4c51adb3e1477c530b07a733b6b68073d58c78f5ef88f3402"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              }
+            ]
+          }
+        },
         "f524f881718527aae7f8cbf8c895b52bbbd4d52515687860f5e549ba989eb5b6": {
           "added": 1798123435000,
           "file": {

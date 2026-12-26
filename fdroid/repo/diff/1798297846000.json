@@ -1,0 +1,117 @@
+{
+  "repo": {
+    "timestamp": 1798297863000
+  },
+  "packages": {
+    "com.magamajo.trampoline": {
+      "metadata": {
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/1.jpg",
+                "sha256": "30e69e0bfe4ba55319a5b094ab377ccfa0d3ca2d273f86d1d7ec1d5f59667e3d",
+                "size": 145898
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/10.jpg",
+                "sha256": "fa4c465644271b5195c7796a97b871871ad40f88962691fd52cdc25109df9f3a",
+                "size": 157294
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/11.jpg",
+                "sha256": "5c62120e11e84c16f9e0e556c8f186436fb5a2aad25ffe91d93133f09a0405ff",
+                "size": 151438
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/12.jpg",
+                "sha256": "ee401474222b36e9ba2cb638a627118583e92a906bf788881552ec095f0b78c5",
+                "size": 178941
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/13.jpg",
+                "sha256": "05be40b6a843b442389d6758d428dc9d5236182ee1918e46828fa2c613259ae5",
+                "size": 147330
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/14.jpg",
+                "sha256": "e77f454be72d1f0bf5670a0133cf0881f9ddc594708601084914f2376e86c8c0",
+                "size": 149554
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/15.jpg",
+                "sha256": "5f63e561b7d31865138f90f21315f819c68bb830df89833e1f7929b17370cd38",
+                "size": 150882
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/16.jpg",
+                "sha256": "91b87d6dc02a2eaec2a5e467130251a90eb163e9336c15e3beecbcdd2e37625f",
+                "size": 134282
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/17.jpg",
+                "sha256": "65bb88d085504f19b591b6e09e00c51590491dedc5383c6a29997f2c2b9378f6",
+                "size": 126630
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/18.jpg",
+                "sha256": "667df6e5b36582106086959756aaacc8bd404415d1d902ec347af60f3e1f1e69",
+                "size": 166277
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/19.jpg",
+                "sha256": "b66ee99711d4436e5487fc06828042bf1656080e94822cf241218ed25cb187e1",
+                "size": 134412
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/2.jpg",
+                "sha256": "7f75b84231f74773f0f8def8692ed57940a1bdf77253abcd3e6c6d0cab71debd",
+                "size": 233623
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/3.jpg",
+                "sha256": "4a165b02f5ffc774330d8d1508913f1f9fb3a0863153781db5a14a7bde86add3",
+                "size": 147981
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/4.jpg",
+                "sha256": "8c3bbf513688d9d16155cafb2f68f325e98432bb2d4b9f661a7dcbc46c27d197",
+                "size": 135557
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/5.jpg",
+                "sha256": "7a88410fdefc44c0124f388c925121ce82bf9229f067883e622ffb4383dc7793",
+                "size": 149334
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/6.jpg",
+                "sha256": "74f8ce80b099d31a16ac8165bdfe9273017001efdbdea35a92f21b697206fa6b",
+                "size": 139547
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/7.jpg",
+                "sha256": "56cef8aa06496374e8a9de25fcd671a3e614d090788a22b5570dca36b512e40b",
+                "size": 137382
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/8.jpg",
+                "sha256": "c20137ea9e10f9d30ab71806ab1e57791b8921f9f44b7a8f07dc6f3aae837a01",
+                "size": 144481
+              },
+              {
+                "name": "/com.magamajo.trampoline/en-US/phoneScreenshots/9.jpg",
+                "sha256": "c55911d401b885d0e112eddbc5c1daab40db8f2e7113a55f71acc4b6e04e9fda",
+                "size": 148251
+              }
+            ]
+          }
+        }
+      },
+      "versions": {
+        "d01eb106de474a958139de9818f67c6f645b8930c7dccdcdb7cf9cc41f06846a": {
+          "releaseChannels": null
+        }
+      }
+    }
+  }
+}
